@@ -1,4 +1,4 @@
-###_Welcome to the Anomalies wiki!_
+### _Welcome to the Anomalies wiki!_
 
 **Anomalies** is a minimalistic puzzle game about identifying and removing squares that fit set conditions. The game was intended to be enticing and somewhat eerie.
 
